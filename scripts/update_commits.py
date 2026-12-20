@@ -30,7 +30,7 @@ for e in events:
     if len(lines) >= LIMIT:
         break
 
-block = "```text\n$ git log --oneline\n" + "\n".join(lines or ["(belum ada commit publik)"]) + "\n```"
+block = "```text\n$ git log --oneline\n" + "\n".join(lines or ["(no public commits yet)"]) + "\n```"
 
 with open("README.md", encoding="utf-8") as f:
     text = f.read()
