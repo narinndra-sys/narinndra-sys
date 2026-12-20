@@ -16,7 +16,7 @@ jobs:
       - name: Generate snake from the contribution graph
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: ${{ github.narinndra-sys }}
           outputs: |
             dist/github-snake.svg?color_snake=%23d9bf80&color_dots=%23272019,%236d4841,%2388623e,%23c0ae82,%23d9bf80&color_dot_border=%2313100b
 
