@@ -24,8 +24,6 @@
       <br/><br/>
       Beyond shipping web features, I'm drawn to what happens beneath the surface modeling how information is stored, indexed, and queried efficiently, and exploring how systems can learn from data to uncover useful patterns while continuously refining my projects through iteration.
       <br/><br/>
-      ⚙️ <b>Tech Stack:</b>
-      <br/>
       <img src="https://img.shields.io/badge/PHP-88623e?style=for-the-badge&logo=php&logoColor=d9bf80" alt="PHP"/>
       <img src="https://img.shields.io/badge/Java-88623e?style=for-the-badge&logo=openjdk&logoColor=d9bf80" alt="Java"/>
       <img src="https://img.shields.io/badge/Python-88623e?style=for-the-badge&logo=python&logoColor=d9bf80" alt="Python"/>
@@ -68,7 +66,7 @@
       </ul>
     </td>
     <td width="26%" align="center">
-      <img src="assets/cat terminal.jpe" alt="" width="180"/>
+      <img src="assets/download (5).jpe" alt="" width="180"/>
     </td>
   </tr>
 </table>
