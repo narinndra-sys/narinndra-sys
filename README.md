@@ -75,12 +75,6 @@
 
 ## Latest Commits
 
-<!--COMMITS:START-->
-```text
-(will be updated automatically by GitHub Actions)
-```
-<!--COMMITS:END-->
-
 ## Connect
 
 <div align="center">
