@@ -42,7 +42,8 @@
 ## Contributions
 
 <div align="center">
-<img data-importer="snake" src="https://raw.githubusercontent.com/narinndra-sys/narinndra-sys/snake-output/snake.svg" alt="Snake animation" />
+
+<img src="https://raw.githubusercontent.com/narinndra-sys/narinndra-sys/output/github-snake.svg" alt="Snake eating my contribution graph" width="100%"/>
 
 </div>
 
@@ -70,6 +71,12 @@
 </table>
 
 ## Latest Commits
+
+<!--COMMITS:START-->
+```text
+(will be updated automatically by GitHub Actions)
+```
+<!--COMMITS:END-->
 
 ## Connect
 
