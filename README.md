@@ -20,18 +20,21 @@
     <td>
       <b>Hello, I'm Narinndra.</b>
       <br/><br/>
-      I'm a student focused on web development. I build web applications with PHP (MVC) and MySQL, with an emphasis on clean code structure and user-friendly interfaces.
+      I'm a student focused on full-stack web development, building applications with an emphasis on clean architecture, dependable data layers, and intuitive interfaces.
       <br/><br/>
-      I'm currently strengthening my skills in database design, back-end architecture, and front-end development, and I continuously refine my projects through iteration.
+      Beyond shipping web features, I'm drawn to what happens beneath the surface—modeling how information is stored, indexed, and queried efficiently, and exploring how systems can learn from data to uncover useful patterns—while continuously refining my projects through iteration.
       <br/><br/>
       ⚙️ <b>Tech Stack:</b>
       <br/>
       <img src="https://img.shields.io/badge/PHP-88623e?style=for-the-badge&logo=php&logoColor=d9bf80" alt="PHP"/>
-      <img src="https://img.shields.io/badge/MySQL-88623e?style=for-the-badge&logo=mysql&logoColor=d9bf80" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Java-88623e?style=for-the-badge&logo=openjdk&logoColor=d9bf80" alt="Java"/>
+      <img src="https://img.shields.io/badge/Python-88623e?style=for-the-badge&logo=python&logoColor=d9bf80" alt="Python"/>
       <img src="https://img.shields.io/badge/JavaScript-88623e?style=for-the-badge&logo=javascript&logoColor=d9bf80" alt="JavaScript"/>
+      <img src="https://img.shields.io/badge/React-88623e?style=for-the-badge&logo=react&logoColor=d9bf80" alt="React"/>
+      <img src="https://img.shields.io/badge/Vite-88623e?style=for-the-badge&logo=vite&logoColor=d9bf80" alt="Vite"/>
       <img src="https://img.shields.io/badge/HTML5-88623e?style=for-the-badge&logo=html5&logoColor=d9bf80" alt="HTML5"/>
       <img src="https://img.shields.io/badge/CSS3-88623e?style=for-the-badge&logo=css3&logoColor=d9bf80" alt="CSS3"/>
-      <img src="https://img.shields.io/badge/Python-88623e?style=for-the-badge&logo=python&logoColor=d9bf80" alt="Python"/>
+      <img src="https://img.shields.io/badge/SQL-88623e?style=for-the-badge" alt="SQL"/>
       <br/><br/>
       <img src="https://img.shields.io/badge/Railway-6d4841?style=for-the-badge&logo=railway&logoColor=d9bf80" alt="Railway"/>
       <img src="https://img.shields.io/badge/Vercel-6d4841?style=for-the-badge&logo=vercel&logoColor=d9bf80" alt="Vercel"/>
