@@ -10,7 +10,7 @@
 
 </div>
 
-## 🔸 About Me
+## About Me
 
 <table>
   <tr>
@@ -39,15 +39,14 @@
   </tr>
 </table>
 
-## 🔸 Contributions
+## Contributions
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/narinndra-sys/narinndra-sys/output/github-snake.svg" alt="Snake eating my contribution graph" width="100%"/>
+<img data-importer="snake" src="https://raw.githubusercontent.com/narinndra-sys/narinndra-sys/snake-output/snake.svg" alt="Snake animation" />
 
 </div>
 
-## 🔸 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
@@ -70,15 +69,15 @@
   </tr>
 </table>
 
-## 🔸 Latest Commits
+## Latest Commits
 
-## 🔸 Connect
+## Connect
 
 <div align="center">
 
 <a href="https://github.com/narinndra-sys"><img src="https://img.shields.io/badge/GITHUB-453f36?style=for-the-badge&logo=github&logoColor=d9bf80" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/username"><img src="https://img.shields.io/badge/LINKEDIN-88623e?style=for-the-badge&logo=linkedin&logoColor=d9bf80" alt="LinkedIn"/></a>
-<a href="mailto:orphune42@gmail.com"><img src="https://img.shields.io/badge/EMAIL-6d4841?style=for-the-badge&logo=gmail&logoColor=d9bf80" alt="Email"/></a>
+<a href="https://linkedin.com/in/salsabilanadhirarindra"><img src="https://img.shields.io/badge/LINKEDIN-88623e?style=for-the-badge&logo=linkedin&logoColor=d9bf80" alt="LinkedIn"/></a>
+<a href="mailto:salsabilarindra757@gmail.com"><img src="https://img.shields.io/badge/EMAIL-6d4841?style=for-the-badge&logo=gmail&logoColor=d9bf80" alt="Email"/></a>
 
 </div>
 
