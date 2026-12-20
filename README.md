@@ -20,9 +20,9 @@
     <td>
       <b>Hello, I'm Narinndra.</b>
       <br/><br/>
-      I'm a student focused on full-stack web development, building applications with an emphasis on clean architecture, dependable data layers, and intuitive interfaces.
+      I'm a student focused on web development, building applications with an emphasis on clean architecture, dependable data layers, and intuitive interfaces.
       <br/><br/>
-      Beyond shipping web features, I'm drawn to what happens beneath the surface—modeling how information is stored, indexed, and queried efficiently, and exploring how systems can learn from data to uncover useful patterns—while continuously refining my projects through iteration.
+      Beyond shipping web features, I'm drawn to what happens beneath the surface modeling how information is stored, indexed, and queried efficiently, and exploring how systems can learn from data to uncover useful patterns while continuously refining my projects through iteration.
       <br/><br/>
       ⚙️ <b>Tech Stack:</b>
       <br/>
@@ -68,7 +68,7 @@
       </ul>
     </td>
     <td width="26%" align="center">
-      <img src="assets/thumb.png" alt="" width="180"/>
+      <img src="assets/cat terminal.jpe" alt="" width="180"/>
     </td>
   </tr>
 </table>
